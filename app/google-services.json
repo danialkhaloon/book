@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "427486058854",
+    "project_id": "book-management-fc87f",
+    "storage_bucket": "book-management-fc87f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427486058854:android:6ec53a23561a33f58a10a7",
+        "android_client_info": {
+          "package_name": "com.example.assignment3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaRbQM-A3wnfoPGxaYgDuFsJYqAHF70WQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
